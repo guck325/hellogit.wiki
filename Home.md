@@ -6,5 +6,5 @@
 ![image](https://user-images.githubusercontent.com/121115015/227065080-545c86bd-442d-4efd-b9b2-4d7111c7ec81.png)
 
 
-[핑핑이 보러가기] (./wiki/SecondPage)
-- [[SecondPage]]
+[핑핑이 보러가기] ([./wiki/SecondPage](https://github.com/guck325/HelloGit/wiki))
+- [[여기클릭 |SecondPage]]
